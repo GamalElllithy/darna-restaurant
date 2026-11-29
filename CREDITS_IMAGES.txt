@@ -1,0 +1,41 @@
+DARNA - image sources (kept in repo only, not shown in the UI)
+
+hero.webp: Pexels photo 35336025 (https://www.pexels.com/photo/35336025/) - Pexels License, no attribution required
+hummus.webp: Pexels photo 18674114 (https://www.pexels.com/photo/18674114/) - Pexels License, no attribution required
+baba.webp: Mutabbal, Las Siete Orillas project - Wikimedia Commons, CC BY-SA 4.0 (https://commons.wikimedia.org/w/index.php?curid=116417797)
+fattoush.webp: Pexels photo 4768991 (https://www.pexels.com/photo/4768991/) - Pexels License, no attribution required
+kebab.webp: Pexels photo 28635476 (https://www.pexels.com/photo/28635476/) - Pexels License, no attribution required
+kofta.webp: Pexels photo 14457194 (https://www.pexels.com/photo/14457194/) - Pexels License, no attribution required
+tawook.webp: Pexels photo 30682903 (https://www.pexels.com/photo/30682903/) - Pexels License, no attribution required
+mandi.webp: Pexels photo 9738983 (https://www.pexels.com/photo/9738983/) - Pexels License, no attribution required
+kabsa.webp: Pexels photo 32986473 (https://www.pexels.com/photo/32986473/) - Pexels License, no attribution required
+molokhia.webp: Pexels photo 17696680 (https://www.pexels.com/photo/17696680/) - Pexels License, no attribution required
+manakish.webp: Pexels photo 6631954 (https://www.pexels.com/photo/6631954/) - Pexels License, no attribution required
+pita.webp: Pexels photo 5835339 (https://www.pexels.com/photo/5835339/) - Pexels License, no attribution required
+kunafa.webp: qwaider al nabulsi kunafa al nama - Flickr, CC BY 2.0 (https://www.flickr.com/photos/93084842@N03/11389641075)
+baklava.webp: Pexels photo 25810607 (https://www.pexels.com/photo/25810607/) - Pexels License, no attribution required
+ummali.webp: Om Ali in Khal el Khalili - Wikimedia Commons, CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:Om_Ali_in_Khal_el_Khalili.jpg)
+coffee.webp: Pexels photo 31330206 (https://www.pexels.com/photo/31330206/) - Pexels License, no attribution required
+jallab.webp: Pexels photo 41109545 (https://www.pexels.com/photo/41109545/) - Pexels License, no attribution required
+juice.webp: Pexels photo 8215113 (https://www.pexels.com/photo/8215113/) - Pexels License, no attribution required
+interior.webp: Pexels photo 958547 (https://www.pexels.com/photo/958547/) - Pexels License, no attribution required
+family.webp: Pexels photo 14715769 (https://www.pexels.com/photo/14715769/) - Pexels License, no attribution required
+gathering.webp: Pexels photo 9127571 (https://www.pexels.com/photo/9127571/) - Pexels License, no attribution required
+table.webp: Pexels photo 14654379 (https://www.pexels.com/photo/14654379/) - Pexels License, no attribution required
+table2.webp: Pexels photo 37206732 (https://www.pexels.com/photo/37206732/) - Pexels License, no attribution required
+mezze.webp: Pexels photo 2452060 (https://www.pexels.com/photo/2452060/) - Pexels License, no attribution required
+platter.webp: Pexels photo 8148149 (https://www.pexels.com/photo/8148149/) - Pexels License, no attribution required
+oven.webp: Pexels photo 37674541 (https://www.pexels.com/photo/37674541/) - Pexels License, no attribution required
+pottery.webp: Pexels photo 17962521 (https://www.pexels.com/photo/17962521/) - Pexels License, no attribution required
+door.webp: Pexels photo 11231039 (https://www.pexels.com/photo/11231039/) - Pexels License, no attribution required
+spices.webp: Pexels photo 32281630 (https://www.pexels.com/photo/32281630/) - Pexels License, no attribution required
+dates.webp: Pexels photo 17877978 (https://www.pexels.com/photo/17877978/) - Pexels License, no attribution required
+tea.webp: Pexels photo 2748538 (https://www.pexels.com/photo/2748538/) - Pexels License, no attribution required
+chef.webp: Pexels photo 8629103 (https://www.pexels.com/photo/8629103/) - Pexels License, no attribution required
+sweets.webp: Pexels photo 32562202 (https://www.pexels.com/photo/32562202/) - Pexels License, no attribution required
+lantern.webp: Pexels photo 14512855 (https://www.pexels.com/photo/14512855/) - Pexels License, no attribution required
+brass.webp: Pexels photo 36772044 (https://www.pexels.com/photo/36772044/) - Pexels License, no attribution required
+shared.webp: Pexels photo 6955644 (https://www.pexels.com/photo/6955644/) - Pexels License, no attribution required
+restaurant.webp: Pexels photo 958547 (https://www.pexels.com/photo/958547/) - Pexels License, no attribution required
+zaatar.webp: Pexels photo 10487762 (https://www.pexels.com/photo/10487762/) - Pexels License, no attribution required
+kunafa2.webp: KONAFA - Wikimedia Commons, CC BY 3.0 (https://commons.wikimedia.org/wiki/File:KONAFA.JPG)
