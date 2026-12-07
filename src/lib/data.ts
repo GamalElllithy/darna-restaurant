@@ -40,7 +40,7 @@ export const DISH_IMG: Record<DishKey, string> = {
   juice: 'images/juice.webp',
 }
 
-export const WHATSAPP_NUMBER = '201069770082'
+export const WHATSAPP_NUMBER = '201000000000' // placeholder demo line, swap for the real one
 
 export const SIGNATURE: { img: string; }[] = [
   { img: 'images/kunafa2.webp' },

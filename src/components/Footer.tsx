@@ -31,7 +31,7 @@ export default function Footer() {
             <ul className="space-y-2.5 text-cream/80">
               <li className="flex items-center gap-2.5">
                 <Phone size={15} className="text-gold shrink-0" />
-                <a href={`https://wa.me/${WHATSAPP_NUMBER}`} className="hover:text-gold transition-colors" dir="ltr">+20 106 977 0082</a>
+                <a href={`https://wa.me/${WHATSAPP_NUMBER}`} className="hover:text-gold transition-colors" dir="ltr">+20 100 000 0000</a>
               </li>
               <li className="flex items-center gap-2.5">
                 <Mail size={15} className="text-gold shrink-0" />
