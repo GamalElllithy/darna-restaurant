@@ -7,6 +7,7 @@ import Reveal from '../components/Reveal'
 import ArchImage from '../components/ArchImage'
 import SectionHead from '../components/SectionHead'
 import { SIGNATURE, TABLE_SPOTS, GALLERY, DISH_IMG, type DishKey } from '../lib/data'
+import { srcSet } from '../lib/imgset'
 
 function Hero() {
   const { t } = useTranslation()
@@ -28,7 +29,7 @@ function Hero() {
   return (
     <section ref={ref} className="relative min-h-screen overflow-hidden bg-date">
       <div className="absolute inset-0">
-        <img src="images/hero.webp" alt="" className="hero-img img-cover scale-110 opacity-80" />
+        <img decoding="async" fetchPriority="high" src="images/hero.webp" srcSet={srcSet('images/hero.webp')} sizes="100vw" alt="" className="hero-img img-cover scale-110 opacity-80" />
         <div className="absolute inset-0 bg-gradient-to-b from-date/70 via-date/35 to-date/85" />
       </div>
       <div className="absolute inset-0 geo-pattern opacity-[0.07] pattern-drift" aria-hidden="true" />
@@ -85,7 +86,7 @@ function Philosophy() {
           <ArchImage src="images/table.webp" alt={t('philosophy.title')} />
           <Reveal delay={0.25} className="absolute -bottom-8 -start-4 sm:-start-10 w-40 sm:w-56">
             <div className="arch-soft aspect-square shadow-2xl shadow-date/25">
-              <img src="images/mezze.webp" alt="" className="img-cover" loading="lazy" />
+              <img decoding="async" src="images/mezze.webp" srcSet={srcSet('images/mezze.webp')} sizes="100vw" alt="" className="img-cover" loading="lazy" />
             </div>
           </Reveal>
         </div>
@@ -135,7 +136,7 @@ function Signature() {
       <div ref={ref} className="relative mt-14 h-screen overflow-hidden">
         {SIGNATURE.map((s, i) => (
           <div key={i} className="sig-slide absolute inset-0">
-            <img src={s.img} alt={items[i]?.name} className="img-cover" />
+            <img decoding="async" loading="lazy" src={s.img} srcSet={srcSet(s.img)} sizes="100vw" alt={items[i]?.name} className="img-cover" />
             <div className="absolute inset-0 bg-gradient-to-t from-date/90 via-date/25 to-date/30" />
             <div className="sig-caption absolute bottom-0 inset-x-0 pb-16 pt-32">
               <div className="mx-auto max-w-7xl px-5 sm:px-8">
@@ -187,7 +188,7 @@ function Hospitality() {
               <div className={`${i % 2 === 1 ? 'lg:order-2' : ''}`}>
                 <Reveal>
                   <div className="arch aspect-[4/5] max-w-md overflow-hidden">
-                    <img src={s.img} alt={s.t} className="hos-img img-cover scale-125" loading="lazy" />
+                    <img decoding="async" src={s.img} srcSet={srcSet(s.img)} sizes="100vw" alt={s.t} className="hos-img img-cover scale-125" loading="lazy" />
                   </div>
                 </Reveal>
               </div>
@@ -231,7 +232,7 @@ function Kitchen() {
             <Reveal key={i} delay={i * 0.12}>
               <div className="dish-card group relative overflow-hidden rounded-2xl">
                 <div className="aspect-[4/5]">
-                  <img src={c.img} alt={c.label} className="img-cover" loading="lazy" />
+                  <img decoding="async" src={c.img} srcSet={srcSet(c.img)} sizes="100vw" alt={c.label} className="img-cover" loading="lazy" />
                 </div>
                 <div className="absolute inset-0 bg-gradient-to-t from-date/80 to-transparent" />
                 <p className="absolute bottom-5 start-5 end-5 text-cream font-semibold">{c.label}</p>
@@ -255,7 +256,7 @@ function ArabicTable() {
         <SectionHead dark eyebrow={t('arabicTable.eyebrow')} title={t('arabicTable.title')} body={t('arabicTable.p')} />
         <Reveal className="mt-14">
           <div className="relative mx-auto max-w-4xl overflow-hidden rounded-[2.5rem] border border-gold/25 shadow-2xl shadow-black/40">
-            <img src="images/restaurant.webp" alt={t('arabicTable.title')} className="h-[26rem] w-full object-cover sm:h-[32rem]" />
+            <img decoding="async" loading="lazy" src="images/restaurant.webp" srcSet={srcSet('images/restaurant.webp')} sizes="100vw" alt={t('arabicTable.title')} className="h-[26rem] w-full object-cover sm:h-[32rem]" />
             <div className="absolute inset-0 bg-date/20" />
             {TABLE_SPOTS.map((s) => (
               <button
@@ -272,7 +273,7 @@ function ArabicTable() {
               <div className="absolute bottom-5 start-5 end-5 sm:end-auto sm:max-w-sm rounded-2xl bg-cream/95 p-5 backdrop-blur shadow-xl">
                 <div className="flex items-center gap-4">
                   <div className="arch-soft h-16 w-16 shrink-0 overflow-hidden">
-                    <img src={DISH_IMG[active]} alt="" className="img-cover" />
+                    <img decoding="async" loading="lazy" src={DISH_IMG[active]} srcSet={srcSet(DISH_IMG[active])} sizes="100vw" alt="" className="img-cover" />
                   </div>
                   <div>
                     <h4 className="font-display text-xl font-semibold text-date">{t(`dishes.${active}.name`)}</h4>
@@ -351,7 +352,7 @@ function Gallery() {
         <div className="gal-track flex w-max gap-5 px-5 sm:px-8">
           {GALLERY.map((g, i) => (
             <div key={i} className={`overflow-hidden ${i % 3 === 1 ? 'arch aspect-[3/4] w-64 sm:w-80' : 'rounded-2xl aspect-[4/5] w-72 sm:w-96'}`}>
-              <img src={g} alt="" className="img-cover" loading="lazy" />
+              <img decoding="async" src={g} srcSet={srcSet(g)} sizes="100vw" alt="" className="img-cover" loading="lazy" />
             </div>
           ))}
         </div>

@@ -7,6 +7,7 @@ import Reveal from '../components/Reveal'
 import SectionHead from '../components/SectionHead'
 import { WHATSAPP_NUMBER } from '../lib/data'
 import { CheckCircle2 } from 'lucide-react'
+import { srcSet } from '../lib/imgset'
 
 const schema = z.object({
   name: z.string().min(2),
@@ -133,7 +134,7 @@ export default function Reservations() {
 
         <Reveal delay={0.15} className="lg:col-span-2">
           <div className="arch aspect-[3/4] overflow-hidden">
-            <img src="images/tea.webp" alt="" className="img-cover" />
+            <img decoding="async" loading="lazy" src="images/tea.webp" srcSet={srcSet('images/tea.webp')} sizes="100vw" alt="" className="img-cover" />
           </div>
           <div className="mt-6 rounded-2xl bg-sand/60 p-6">
             <p className="eyebrow text-[0.65rem] text-terra">{t('footer.hoursTitle')}</p>

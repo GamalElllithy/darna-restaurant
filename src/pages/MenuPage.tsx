@@ -3,6 +3,7 @@ import Reveal from '../components/Reveal'
 import SectionHead from '../components/SectionHead'
 import { MENU, DISH_IMG } from '../lib/data'
 import { Link } from 'react-router-dom'
+import { srcSet } from '../lib/imgset'
 
 export default function MenuPage() {
   const { t } = useTranslation()
@@ -29,7 +30,7 @@ export default function MenuPage() {
                 <Reveal key={key} delay={i * 0.1}>
                   <article className="dish-card group">
                     <div className="arch aspect-[4/5] overflow-hidden bg-sand">
-                      <img src={DISH_IMG[key]} alt={t(`dishes.${key}.name`)} className="img-cover" loading="lazy" />
+                      <img decoding="async" src={DISH_IMG[key]} srcSet={srcSet(DISH_IMG[key])} sizes="100vw" alt={t(`dishes.${key}.name`)} className="img-cover" loading="lazy" />
                     </div>
                     <div className="mt-5 flex items-start justify-between gap-4">
                       <div>

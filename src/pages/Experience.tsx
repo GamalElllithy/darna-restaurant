@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom'
 import Reveal from '../components/Reveal'
 import SectionHead from '../components/SectionHead'
 import { Users, DoorClosed, LayoutGrid, Sparkles } from 'lucide-react'
+import { srcSet } from '../lib/imgset'
 
 export default function Experience() {
   const { t } = useTranslation()
@@ -28,7 +29,7 @@ export default function Experience() {
             <Reveal key={item.key}>
               <div className={`grid items-stretch gap-0 overflow-hidden rounded-3xl bg-sand/60 lg:grid-cols-2`}>
                 <div className={`relative min-h-72 ${i % 2 === 1 ? 'lg:order-2' : ''}`}>
-                  <img src={imgs[item.key]} alt={item.name} className="absolute inset-0 img-cover" loading="lazy" />
+                  <img decoding="async" src={imgs[item.key]} srcSet={srcSet(imgs[item.key])} sizes="100vw" alt={item.name} className="absolute inset-0 img-cover" loading="lazy" />
                 </div>
                 <div className={`flex flex-col justify-center p-8 sm:p-14 ${i % 2 === 1 ? 'lg:order-1' : ''}`}>
                   <div className="flex h-12 w-12 items-center justify-center rounded-full bg-terra/10 text-terra">

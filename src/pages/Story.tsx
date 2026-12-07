@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom'
 import Reveal from '../components/Reveal'
 import SectionHead from '../components/SectionHead'
 import ArchImage from '../components/ArchImage'
+import { srcSet } from '../lib/imgset'
 
 export default function Story() {
   const { t } = useTranslation()
@@ -20,7 +21,7 @@ export default function Story() {
       <div className="relative mx-auto mt-10 max-w-5xl px-5 sm:px-8">
         <Reveal>
           <div className="arch aspect-[16/10] overflow-hidden">
-            <img src="images/door.webp" alt="" className="img-cover" />
+            <img decoding="async" loading="lazy" src="images/door.webp" srcSet={srcSet('images/door.webp')} sizes="100vw" alt="" className="img-cover" />
           </div>
         </Reveal>
       </div>
@@ -48,7 +49,7 @@ export default function Story() {
 
       <section className="relative overflow-hidden bg-date py-24">
         <div className="absolute inset-0">
-          <img src="images/lantern.webp" alt="" className="img-cover opacity-25" />
+          <img decoding="async" loading="lazy" src="images/lantern.webp" srcSet={srcSet('images/lantern.webp')} sizes="100vw" alt="" className="img-cover opacity-25" />
           <div className="absolute inset-0 bg-date/70" />
         </div>
         <div className="relative mx-auto max-w-3xl px-5 text-center">

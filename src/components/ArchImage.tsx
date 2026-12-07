@@ -1,5 +1,6 @@
 import { useEffect, useRef } from 'react'
 import { gsap } from '../lib/anim'
+import { srcSet } from '../lib/imgset'
 
 export default function ArchImage({
   src,
@@ -45,7 +46,7 @@ export default function ArchImage({
   }, [])
   return (
     <div ref={ref} className={`arch ${ratio} ${className}`} style={{ clipPath: 'inset(100% 0% 0% 0%)' }}>
-      <img src={src} alt={alt} className="img-cover" loading="lazy" />
+      <img decoding="async" src={src} srcSet={srcSet(src)} sizes="100vw" alt={alt} className="img-cover" loading="lazy" />
     </div>
   )
 }
