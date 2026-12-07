@@ -14,6 +14,9 @@
 
 html {
   scroll-behavior: auto;
+  /* iOS/Safari and Samsung Internet do not reliably stop horizontal panning when the
+     clip is set on <body> alone, so pin it on both elements. */
+  overflow-x: hidden;
 }
 
 html.lenis, html.lenis body { height: auto; }
@@ -120,6 +123,10 @@ html[dir="rtl"] .eyebrow { letter-spacing: 0.12em; }
 /* Form fields */
 .field {
   width: 100%;
+  /* Grid/flex items default to min-width:auto, so a native date/time control can
+     force the reservation form wider than the screen on iOS. */
+  min-width: 0;
+  max-width: 100%;
   background: transparent;
   border: 0;
   border-bottom: 1px solid color-mix(in srgb, var(--color-date) 30%, transparent);
